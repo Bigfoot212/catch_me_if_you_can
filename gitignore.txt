@@ -1,0 +1,22 @@
+# Godot-specific ignores
+.godot/
+.import/
+export_presets.cfg
+
+# Mono-specific ignores (if applicable)
+.mono/
+data_*/
+mono_crash.*.json
+
+# System ignores
+.DS_Store
+.directory
+Thumbs.db
+
+# Build/Export outputs (ignoruje vyexportované builds, pokud je ukládáš do složky projektu)
+*.exe
+*.wasm
+*.js
+*.html
+*.apk
+*.aar
